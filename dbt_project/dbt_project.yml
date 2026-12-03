@@ -1,0 +1,28 @@
+
+# Credit Risk Modelling dbt project
+
+name: 'credit_risk'
+version: '1.0.0'
+config-version: 2
+
+# Connection profile defined in ~/.dbt/profiles.yml
+profile: 'credit_risk'
+
+# dbt project directories
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+# Directories removed when running dbt clean
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+# Default model configuration
+models:
+  credit_risk:
+    staging:
+      +materialized: view

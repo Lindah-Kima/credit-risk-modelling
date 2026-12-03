@@ -1,0 +1,7 @@
+
+psycopg[binary]
+python-dotenv
+
+# dbt and PostgreSQL adapter
+dbt-core==1.12.8
+dbt-postgres==1.11.0

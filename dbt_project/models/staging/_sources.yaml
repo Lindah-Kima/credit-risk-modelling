@@ -1,0 +1,27 @@
+
+version: 2
+
+sources:
+  - name: credit_risk_raw
+    database: defaultdb
+    schema: credit_risk_raw
+    description: "Raw source tables ingested from the credit risk datasets."
+
+    tables:
+      - name: customers
+        description: "Customer demographic and profile information."
+
+      - name: loan_applications
+        description: "Loan application records, assessments and outcomes."
+
+      - name: crb_loans
+        description: "Credit bureau loan and repayment information."
+
+      - name: previous_loans
+        description: "Customers' historical loan records."
+
+      - name: monthly_payments
+        description: "Monthly repayment records associated with previous loans."
+
+      - name: mpesa_summary
+        description: "M-Pesa financial summaries associated with loan applications."
