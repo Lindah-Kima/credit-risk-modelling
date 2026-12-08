@@ -1,3 +1,4 @@
+# Declares the raw PostgreSQL tables dbt uses as source data, allowing models to reference them consistently and establish source-level documentation and testing.
 
 version: 2
 
