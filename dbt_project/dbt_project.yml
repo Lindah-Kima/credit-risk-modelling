@@ -1,3 +1,4 @@
+# Defines the dbt project's configuration, including its name, profile, directory paths, and default model materialisation settings.
 
 # Credit Risk Modelling dbt project
 
