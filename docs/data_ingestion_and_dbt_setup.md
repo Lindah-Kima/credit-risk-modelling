@@ -197,6 +197,8 @@ The project is configured to use dbt's v1 project configuration (`config-version
 
 The profile is named `credit_risk`, with a `dev` target using the PostgreSQL adapter. Connection values are read from environment variables:
 
+Defines the database connection settings dbt uses to connect to PostgreSQL, including the host, port, credentials, database, and target schema. Credentials are supplied through environment variables.
+
 ```yaml
 credit_risk:
   target: dev
